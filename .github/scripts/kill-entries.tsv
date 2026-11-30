@@ -1,0 +1,357 @@
+lib/atlas_pca/a2a.rb	test/test_a2a.rb
+lib/atlas_pca/a2a_binding.rb	test/test_ref_a2a_binding.rb
+lib/atlas_pca/a2a_card.rb	test/test_ref_a2a_card.rb
+lib/atlas_pca/abe.rb	test/test_fame_pyecc.rb test/test_ref_abe.rb
+lib/atlas_pca/abe_policy.rb	test/test_duplicate_member_sites.rb test/test_fame_pyecc.rb test/test_ref_abe.rb
+lib/atlas_pca/acp.rb	test/test_ref_acp.rb
+lib/atlas_pca/action_schema_api.rb	test/test_ref_action_schema.rb
+lib/atlas_pca/actions.rb	test/test_actions_vectors.rb test/test_ref_goal_selectors.rb test/test_ref_sibling_ports.rb test/test_reference_helpers.rb
+lib/atlas_pca/actions_approval_profiles.rb	test/test_ref_actions_approval_profiles.rb test/test_ref_sibling_ports.rb
+lib/atlas_pca/actions_author.rb	test/test_ref_actions_author.rb test/test_ref_actions_yaml_load.rb
+lib/atlas_pca/actions_build.rb	test/test_ref_actions_build.rb
+lib/atlas_pca/actions_builtin.rb	test/test_ref_actions_build.rb test/test_ref_actions_hosted.rb test/test_ref_sign_builtins.rb test/test_reference_helpers.rb
+lib/atlas_pca/actions_compat.rb	test/test_ref_actions_compat.rb
+lib/atlas_pca/actions_confirmation.rb	test/test_ref_actions_sel_conf.rb
+lib/atlas_pca/actions_derive.rb	test/test_ref_actions_derive.rb
+lib/atlas_pca/actions_diff.rb	test/test_ref_actions_diff.rb
+lib/atlas_pca/actions_effective.rb	test/test_ref_actions_derive.rb test/test_ref_actions_diff.rb
+lib/atlas_pca/actions_evolve.rb	test/test_ref_actions_evolve.rb
+lib/atlas_pca/actions_hosted.rb	test/test_ref_actions_hosted.rb
+lib/atlas_pca/actions_idpattern.rb	test/test_ref_actions_diff.rb
+lib/atlas_pca/actions_import_asyncapi.rb	test/test_ref_actions_import.rb
+lib/atlas_pca/actions_import_common.rb	test/test_ref_actions_import.rb
+lib/atlas_pca/actions_import_eval.rb	test/test_ref_actions_import_pipeline.rb
+lib/atlas_pca/actions_import_graphql.rb	test/test_ref_actions_import_sdl.rb
+lib/atlas_pca/actions_import_grpc.rb	test/test_ref_actions_import_sdl.rb
+lib/atlas_pca/actions_import_jsonschema.rb	test/test_ref_actions_import.rb
+lib/atlas_pca/actions_import_mcp.rb	test/test_ref_actions_import.rb
+lib/atlas_pca/actions_import_model.rb	test/test_ref_actions_import_suggest.rb
+lib/atlas_pca/actions_import_openapi.rb	test/test_ref_actions_import.rb
+lib/atlas_pca/actions_import_pipeline.rb	test/test_ref_actions_import_pipeline.rb
+lib/atlas_pca/actions_import_suggest.rb	test/test_ref_actions_import_suggest.rb test/test_ref_actions_import_pipeline.rb
+lib/atlas_pca/actions_lint.rb	test/test_ref_actions_lint.rb
+lib/atlas_pca/actions_pack.rb	test/test_ref_actions_pack.rb test/test_ref_sibling_ports.rb test/test_actions_vectors.rb
+lib/atlas_pca/actions_registry.rb	test/test_ref_sibling_ports.rb test/test_ref_actions_pack.rb test/test_actions_vectors.rb
+lib/atlas_pca/actions_render.rb	test/test_ref_actions_render.rb
+lib/atlas_pca/actions_review.rb	test/test_ref_actions_review.rb
+lib/atlas_pca/actions_rules.rb	test/test_ref_actions_rules.rb
+lib/atlas_pca/actions_selector.rb	test/test_ref_actions_sel_conf.rb
+lib/atlas_pca/actions_sync.rb	test/test_ref_actions_build.rb
+lib/atlas_pca/actions_templates.rb	test/test_ref_actions_templates.rb
+lib/atlas_pca/actions_test_runner.rb	test/test_ref_actions_test_runner.rb
+lib/atlas_pca/actions_transparency.rb	test/test_ref_actions_review.rb test/test_ref_actions_pack.rb
+lib/atlas_pca/actions_undo.rb	test/test_ref_actions_lint.rb
+lib/atlas_pca/actions_yaml_emit.rb	test/test_ref_actions_yaml_emit.rb
+lib/atlas_pca/actions_yaml_load.rb	test/test_ref_actions_yaml_load.rb
+lib/atlas_pca/ada_idna.rb	test/test_ada_idna.rb test/test_ref_safety_certificate.rb test/test_ref_vc.rb
+lib/atlas_pca/adapters.rb	test/test_adapters_ai.rb test/test_real_sdks.rb test/test_ref_openai_agents.rb
+lib/atlas_pca/agent.rb	test/test_agent_producer.rb test/test_ref_sibling_ports.rb test/test_adapters_ai.rb test/test_agent_side.rb
+lib/atlas_pca/agent_native.rb	test/test_ref_agent_native.rb
+lib/atlas_pca/agentcard.rb	test/test_ref_agentcard.rb
+lib/atlas_pca/agentcard_card.rb	test/test_ref_a2a_binding.rb
+lib/atlas_pca/aggsig.rb	test/test_ref_aggsig.rb
+lib/atlas_pca/analyzer.rb	test/test_ref_analyzer.rb
+lib/atlas_pca/analyzer_core.rb	test/test_ref_analyzer.rb
+lib/atlas_pca/analyzer_coverage.rb	test/test_ref_analyzer.rb
+lib/atlas_pca/analyzer_exposure.rb	test/test_ref_analyzer.rb
+lib/atlas_pca/analyzer_narrowing.rb	test/test_ref_analyzer.rb
+lib/atlas_pca/analyzer_residual.rb	test/test_ref_analyzer.rb
+lib/atlas_pca/analyzer_validate.rb	test/test_ref_analyzer.rb
+lib/atlas_pca/anthropic.rb	test/test_adapters_ai.rb test/test_real_sdks.rb
+lib/atlas_pca/ap2.rb	test/test_ref_ap2.rb test/test_ref_ap2_binding.rb
+lib/atlas_pca/approval.rb	test/test_approval.rb
+lib/atlas_pca/approval_channels.rb	test/test_approval_channels.rb test/test_undo_stores.rb
+lib/atlas_pca/approvals.rb	test/test_approvals.rb
+lib/atlas_pca/arg_provenance.rb	test/test_provenance_flow.rb test/test_arg_provenance_vectors.rb
+lib/atlas_pca/atomic_kv.rb	test/test_ref_core_stores.rb test/test_bond_settlement.rb test/test_ref_grants.rb test/test_operations.rb
+lib/atlas_pca/attest.rb	test/test_attestation_vectors.rb test/test_nvidia_spdm_version.rb test/test_ref_sevsnp_helpers.rb test/test_strict_json_parsers.rb
+lib/atlas_pca/attest/amd.rb	test/test_attestation_vectors.rb test/test_strict_json_parsers.rb test/test_ref_sevsnp_helpers.rb test/test_attest_helpers.rb
+lib/atlas_pca/attest/azure.rb	test/test_attestation_vectors.rb test/test_attest_helpers.rb test/test_strict_json_parsers.rb test/test_ref_sevsnp_helpers.rb
+lib/atlas_pca/attest/cert.rb	test/test_attestation_vectors.rb test/test_strict_json_parsers.rb test/test_ref_sevsnp_helpers.rb test/test_ref_attest_nvidia.rb
+lib/atlas_pca/attest/common.rb	test/test_strict_json_parsers.rb test/test_attestation_vectors.rb test/test_ref_sevsnp_helpers.rb test/test_attest_helpers.rb
+lib/atlas_pca/attest/der.rb	test/test_attestation_vectors.rb test/test_strict_json_parsers.rb test/test_ref_sevsnp_helpers.rb test/test_attest_helpers.rb
+lib/atlas_pca/attest/gcp.rb	test/test_attestation_vectors.rb test/test_strict_json_parsers.rb test/test_ref_sevsnp_helpers.rb test/test_attest_helpers.rb
+lib/atlas_pca/attest/intel.rb	test/test_attestation_vectors.rb test/test_attest_helpers.rb test/test_strict_json_parsers.rb test/test_ref_sevsnp_helpers.rb
+lib/atlas_pca/attest/nvidia.rb	test/test_ref_attest_nvidia.rb test/test_attestation_vectors.rb test/test_strict_json_parsers.rb test/test_ref_sevsnp_helpers.rb
+lib/atlas_pca/attest/ocsp.rb	test/test_attestation_vectors.rb test/test_strict_json_parsers.rb test/test_ref_sevsnp_helpers.rb test/test_attest_helpers.rb
+lib/atlas_pca/attest/xml.rb	test/test_attestation_vectors.rb test/test_strict_json_parsers.rb test/test_ref_sevsnp_helpers.rb test/test_attest_helpers.rb
+lib/atlas_pca/attest_allowlist.rb	test/test_ref_attest_allowlist.rb
+lib/atlas_pca/attest_eat.rb	test/test_ref_attest_eat.rb
+lib/atlas_pca/attest_eat_admission.rb	test/test_ref_attest_eat.rb
+lib/atlas_pca/attest_eat_common.rb	test/test_ref_attest_eat.rb
+lib/atlas_pca/attest_eat_pqcosign.rb	test/test_ref_attest_eat.rb
+lib/atlas_pca/attest_maa.rb	test/test_ref_attest_maa.rb test/test_authorize.rb test/test_decision.rb test/test_caveat_lang.rb
+lib/atlas_pca/attest_nvidia.rb	test/test_ref_attest_nvidia.rb
+lib/atlas_pca/attest_pq_software.rb	test/test_ref_attest_pq_software.rb test/test_ref_sibling_ports.rb
+lib/atlas_pca/attest_puf.rb	test/test_ref_attest_puf.rb test/test_ref_sibling_ports.rb
+lib/atlas_pca/attest_vendors.rb	test/test_ref_attest_vendors.rb test/test_strict_json_parsers.rb
+lib/atlas_pca/attestation.rb	test/test_ref_frost_net.rb test/test_ref_attestation_soft.rb test/test_contract_r14.rb
+lib/atlas_pca/authorize.rb	test/test_authorize.rb test/test_decision.rb test/test_caveat_lang.rb test/test_store_conformance.rb
+lib/atlas_pca/authzen.rb	test/test_ref_authzen.rb
+lib/atlas_pca/bbs.rb	test/test_bbs_kat.rb test/test_ref_bbs.rb
+lib/atlas_pca/bbs_credential.rb	test/test_ref_bbs.rb
+lib/atlas_pca/beacons.rb	test/test_ref_beacons.rb
+lib/atlas_pca/beacons_api.rb	test/test_ref_beacons.rb
+lib/atlas_pca/bls12.rb	test/test_ref_mpc_ot.rb test/test_bbs_kat.rb test/test_ed25519_mixed_order.rb test/test_ref_abe.rb
+lib/atlas_pca/blueprint.rb	test/test_blueprint.rb test/test_ref_grants.rb
+lib/atlas_pca/bond_pool.rb	test/test_ref_sibling_ports.rb
+lib/atlas_pca/bond_settlement.rb	test/test_bond_settlement.rb test/test_ref_sibling_ports.rb test/test_contract_r14.rb test/test_nonfinite_clock.rb
+lib/atlas_pca/bond_store.rb	test/test_bond_settlement.rb test/test_ref_sibling_ports.rb test/test_nonfinite_clock.rb test/test_ref_core_stores.rb
+lib/atlas_pca/break_glass.rb	test/test_break_glass.rb
+lib/atlas_pca/budget_forecast.rb	test/test_ref_budget_forecast.rb test/test_ref_sibling_ports.rb
+lib/atlas_pca/budget_ledger.rb	test/test_undo_coordinator.rb test/test_ref_core_stores.rb test/test_ref_sibling_ports.rb
+lib/atlas_pca/catalog.rb	test/test_ref_catalog.rb test/test_ref_budget_forecast.rb
+lib/atlas_pca/caveat_lang.rb	test/test_caveat_lang.rb
+lib/atlas_pca/chain_compact.rb	test/test_chain_compact.rb test/test_ref_sibling_ports.rb
+lib/atlas_pca/ciba.rb	test/test_ref_ciba.rb test/test_private_file.rb test/test_nonfinite_clock.rb test/test_ref_ciba_conformance.rb
+lib/atlas_pca/ciba_conformance.rb	test/test_ref_ciba_conformance.rb
+lib/atlas_pca/collation.rb	test/test_ref_ha.rb
+lib/atlas_pca/compliance.rb	test/test_ref_compliance.rb
+lib/atlas_pca/connect.rb	test/test_ref_connect.rb test/test_ref_connectors.rb
+lib/atlas_pca/connect_replay.rb	test/test_ref_dpop.rb test/test_ref_sibling_ports.rb test/test_nonfinite_clock.rb test/test_ref_connect.rb
+lib/atlas_pca/connectors.rb	test/test_ref_connectors.rb test/test_ref_connectors_providers.rb
+lib/atlas_pca/connectors_providers.rb	test/test_ref_connectors_providers.rb test/test_ref_connectors.rb
+lib/atlas_pca/contracts.rb	test/test_ref_prohibitions_contracts.rb
+lib/atlas_pca/control_evals.rb	test/test_dlp.rb test/test_ref_control_evals.rb test/test_ref_control_blue.rb test/test_ref_control_evals_example.rb
+lib/atlas_pca/control_evals_example.rb	test/test_ref_control_evals_example.rb test/test_ref_control_blue.rb test/test_dlp.rb test/test_ref_control_evals.rb
+lib/atlas_pca/core_small.rb	test/test_ref_sibling_ports.rb test/test_sandbox_egress.rb test/test_actions_vectors.rb test/test_nonfinite_clock.rb
+lib/atlas_pca/dataflow.rb	test/test_ref_dataflow.rb test/test_ref_sibling_ports.rb test/test_small_surface.rb
+lib/atlas_pca/decision.rb	test/test_decision.rb
+lib/atlas_pca/detmath.rb	test/test_detmath.rb
+lib/atlas_pca/discovery.rb	test/test_discovery.rb
+lib/atlas_pca/dlp.rb	test/test_dlp.rb
+lib/atlas_pca/doctor.rb	test/test_ref_doctor.rb
+lib/atlas_pca/dpop.rb	test/test_ref_dpop.rb test/test_nonfinite_clock.rb test/test_reference_names.rb test/test_ref_connect.rb
+lib/atlas_pca/durable_state.rb	test/test_durable_state.rb test/test_ref_durable_state.rb test/test_ref_attest_allowlist.rb test/test_ref_attest_maa.rb
+lib/atlas_pca/entropy.rb	test/test_ref_entropy.rb
+lib/atlas_pca/erc7715.rb	test/test_ref_erc7715.rb
+lib/atlas_pca/events.rb	test/test_ref_events.rb test/test_nonfinite_clock.rb test/test_strict_json_parsers.rb
+lib/atlas_pca/evidence.rb	test/test_ref_evidence.rb test/test_ref_evidence_statement.rb test/test_intent_signed.rb
+lib/atlas_pca/evidence_cli.rb	test/test_evidence_cli.rb
+lib/atlas_pca/evidence_verify.rb	test/test_ref_evidence_bundle.rb
+lib/atlas_pca/explain.rb	test/test_ref_explain.rb
+lib/atlas_pca/facade.rb	test/test_policy_templates.rb test/test_agent_side.rb
+lib/atlas_pca/fame.rb	test/test_fame_pyecc.rb test/test_ref_abe.rb
+lib/atlas_pca/fdlibm_pow.rb	test/test_ref_entropy.rb
+lib/atlas_pca/fetch.rb	test/test_ref_fetch.rb test/test_fetch_authorize_options.rb test/test_verifier_hooks.rb
+lib/atlas_pca/fhe.rb	test/test_ref_fhe.rb test/test_reference_helpers.rb
+lib/atlas_pca/fhe_seal.rb	test/test_fhe_seal.rb
+lib/atlas_pca/fndsa.rb	test/test_ref_fndsa.rb test/test_agent_producer.rb test/test_ref_zk.rb test/test_fndsa_core.rb
+lib/atlas_pca/fndsa_native.rb	test/test_agent_producer.rb test/test_fndsa_core.rb test/test_fndsa_e2e.rb test/test_fndsa_native.rb
+lib/atlas_pca/forbid_certificate.rb	test/test_forbid_certificate.rb
+lib/atlas_pca/fresh_at.rb	test/test_fresh_at.rb
+lib/atlas_pca/frontier_signals.rb	test/test_ref_frontier_signals.rb test/test_ref_sibling_ports.rb
+lib/atlas_pca/frost.rb	test/test_ed25519_mixed_order.rb test/test_ref_frost.rb test/test_frost_net_http.rb test/test_frost_dkg_tls.rb
+lib/atlas_pca/frost_dkg.rb	test/test_ref_frost_dkg.rb
+lib/atlas_pca/frost_dkg_channel.rb	test/test_frost_dkg_tls.rb test/test_ref_frost_dkg.rb
+lib/atlas_pca/frost_dkg_tls.rb	test/test_frost_dkg_tls.rb
+lib/atlas_pca/frost_net.rb	test/test_ref_frost_net.rb test/test_frost_net_http.rb test/test_surface_gaps.rb
+lib/atlas_pca/frost_net_http.rb	test/test_frost_net_http.rb
+lib/atlas_pca/frost_nonce_store.rb	test/test_ref_frost_net.rb test/test_ref_attestation_soft.rb
+lib/atlas_pca/frost_pq_api.rb	test/test_ref_frost_net.rb
+lib/atlas_pca/gateway.rb	test/test_ref_gateway.rb test/test_ref_gateway_worker.rb
+lib/atlas_pca/gnap.rb	test/test_ref_gnap.rb test/test_ref_sibling_ports.rb test/test_ref_openai_agents.rb test/test_ref_connectors.rb
+lib/atlas_pca/goal_bench.rb	test/test_ref_goal_bench.rb
+lib/atlas_pca/goal_binding.rb	test/test_ref_goal.rb test/test_utf8_lone_surrogate.rb
+lib/atlas_pca/goal_card.rb	test/test_ref_goal.rb
+lib/atlas_pca/goal_codec.rb	test/test_ref_goal.rb test/test_ref_goal_compiler.rb
+lib/atlas_pca/goal_compiler.rb	test/test_ref_goal.rb test/test_ref_goal_compiler.rb test/test_ref_goal_selectors.rb
+lib/atlas_pca/goal_crc.rb	test/test_ref_goal_drift.rb
+lib/atlas_pca/goal_digests.rb	test/test_ref_goal.rb
+lib/atlas_pca/goal_disambiguate.rb	test/test_ref_goal_nversion.rb
+lib/atlas_pca/goal_drift.rb	test/test_ref_goal_drift.rb
+lib/atlas_pca/goal_error.rb	test/test_ref_goal_kernel.rb test/test_goal_commit_v3.rb test/test_ref_goal_legacy.rb
+lib/atlas_pca/goal_examples.rb	test/test_ref_goal_examples.rb test/test_nonfinite_clock.rb test/test_ref_goal_precedent.rb
+lib/atlas_pca/goal_fmt.rb	test/test_ref_goal.rb
+lib/atlas_pca/goal_interpret.rb	test/test_ref_goal_interpret.rb
+lib/atlas_pca/goal_js.rb	test/test_ref_goal_interpret.rb test/test_ref_goal_legacy.rb test/test_ref_goal_ontology.rb
+lib/atlas_pca/goal_kernel.rb	test/test_ref_goal_kernel.rb
+lib/atlas_pca/goal_legacy.rb	test/test_ref_goal_legacy.rb
+lib/atlas_pca/goal_normalize.rb	test/test_ref_goal.rb
+lib/atlas_pca/goal_nversion.rb	test/test_ref_goal_nversion.rb
+lib/atlas_pca/goal_ontologies.rb	test/test_ref_goal_interpret.rb test/test_ref_goal_ontology.rb test/test_ref_goal_selectors.rb
+lib/atlas_pca/goal_ontology.rb	test/test_ref_goal_ontology.rb test/test_ref_goal_selectors.rb
+lib/atlas_pca/goal_precedent.rb	test/test_ref_goal_precedent.rb
+lib/atlas_pca/goal_refsem.rb	test/test_ref_goal.rb
+lib/atlas_pca/goal_review.rb	test/test_ref_goal_review.rb
+lib/atlas_pca/goal_roundtrip.rb	test/test_ref_goal_interpret.rb test/test_ref_goal_roundtrip.rb
+lib/atlas_pca/goal_selectors.rb	test/test_ref_goal_selectors.rb
+lib/atlas_pca/goal_sign.rb	test/test_ref_goal.rb
+lib/atlas_pca/grants.rb	test/test_ref_grants.rb
+lib/atlas_pca/grants_list.rb	test/test_ref_grants.rb test/test_nonfinite_clock.rb
+lib/atlas_pca/grants_service.rb	test/test_ref_grants.rb
+lib/atlas_pca/grants_shadow.rb	test/test_ref_grants.rb
+lib/atlas_pca/ha.rb	test/test_ref_ha.rb
+lib/atlas_pca/harness.rb	test/test_ref_harness.rb test/test_nonfinite_clock.rb
+lib/atlas_pca/hash_suite.rb	test/test_hash_suite.rb
+lib/atlas_pca/idjag.rb	test/test_ref_idjag.rb
+lib/atlas_pca/immune.rb	test/test_ref_immune.rb test/test_ref_core_research.rb test/test_contract_r14.rb test/test_ref_control_evals_example.rb
+lib/atlas_pca/intent_artifacts.rb	test/test_ref_intent_misc2.rb test/test_surface_gaps.rb
+lib/atlas_pca/intent_classifier.rb	test/test_ref_intent_misc.rb
+lib/atlas_pca/intent_clopper.rb	test/test_ref_intent_stats.rb
+lib/atlas_pca/intent_compilers.rb	test/test_ref_intent_misc.rb test/test_ref_intent_nl.rb
+lib/atlas_pca/intent_constants.rb	test/test_ref_intent_misc2.rb
+lib/atlas_pca/intent_effects.rb	test/test_ref_intent_glue.rb test/test_ref_intent_runtime.rb
+lib/atlas_pca/intent_frames.rb	test/test_ref_intent_glue.rb test/test_ref_intent_misc.rb
+lib/atlas_pca/intent_history.rb	test/test_intent_state.rb
+lib/atlas_pca/intent_jit.rb	test/test_ref_intent_glue.rb test/test_ref_intent_misc.rb test/test_ref_intent_misc2.rb test/test_ref_sibling_ports.rb
+lib/atlas_pca/intent_layers.rb	test/test_ref_intent_layers.rb
+lib/atlas_pca/intent_layers_wallet.rb	test/test_ref_intent_glue.rb test/test_ref_intent_layers.rb
+lib/atlas_pca/intent_learner.rb	test/test_ref_intent_learner.rb
+lib/atlas_pca/intent_map_commit.rb	test/test_ref_intent_mapkit.rb
+lib/atlas_pca/intent_mapkit.rb	test/test_ref_intent_glue.rb test/test_ref_intent_mapkit.rb test/test_ref_intent_multi_agg.rb test/test_ref_wallet_learner.rb
+lib/atlas_pca/intent_metrics.rb	test/test_ref_intent_layers.rb test/test_ref_intent_stats.rb
+lib/atlas_pca/intent_multi.rb	test/test_ref_intent_layers.rb
+lib/atlas_pca/intent_multi_agg.rb	test/test_ref_intent_multi_agg.rb
+lib/atlas_pca/intent_omega.rb	test/test_ref_intent_omega.rb test/test_ref_intent_mapkit.rb test/test_ref_intent_refine.rb test/test_ref_wallet.rb
+lib/atlas_pca/intent_policy.rb	test/test_ref_intent_omega.rb test/test_ref_intent_layers.rb test/test_ref_intent_learner.rb test/test_ref_intent_refine.rb
+lib/atlas_pca/intent_profile.rb	test/test_ref_intent_profile.rb
+lib/atlas_pca/intent_provenance.rb	test/test_ref_intent_misc.rb
+lib/atlas_pca/intent_ramp.rb	test/test_ref_intent_runtime.rb
+lib/atlas_pca/intent_refine.rb	test/test_ref_intent_refine.rb
+lib/atlas_pca/intent_region.rb	test/test_ref_intent_omega.rb
+lib/atlas_pca/intent_render.rb	test/test_ref_intent_render.rb test/test_ref_wallet.rb
+lib/atlas_pca/intent_required.rb	test/test_ref_intent_glue.rb test/test_ref_intent_misc2.rb
+lib/atlas_pca/intent_runtime.rb	test/test_ref_intent_glue.rb test/test_ref_intent_runtime.rb
+lib/atlas_pca/intent_schema.rb	test/test_ref_intent_misc.rb
+lib/atlas_pca/intent_signed.rb	test/test_intent_signed.rb
+lib/atlas_pca/intent_slots.rb	test/test_ref_intent_omega.rb
+lib/atlas_pca/intent_statement.rb	test/test_ref_intent_misc.rb
+lib/atlas_pca/intent_trajectory.rb	test/test_ref_intent_misc.rb
+lib/atlas_pca/intent_ux.rb	test/test_ref_intent_runtime.rb
+lib/atlas_pca/intent_v2.rb	test/test_ref_intent_misc2.rb test/test_intent_state.rb test/test_revocation_staleness.rb test/test_actions_vectors.rb
+lib/atlas_pca/intent_witnesses.rb	test/test_ref_intent_render.rb
+lib/atlas_pca/intent_world.rb	test/test_ref_intent_world.rb
+lib/atlas_pca/invariants.rb	test/test_ref_invariants.rb
+lib/atlas_pca/jose.rb	test/test_ref_scitt.rb test/test_ref_sibling_ports.rb test/test_ref_openai_agents.rb test/test_duplicate_member_sites.rb
+lib/atlas_pca/k3.rb	test/test_k3_vectors.rb
+lib/atlas_pca/k4.rb	test/test_k4.rb
+lib/atlas_pca/kem.rb	test/test_ref_kem.rb
+lib/atlas_pca/langchain.rb	test/test_adapters_ai.rb
+lib/atlas_pca/lease.rb	test/test_lease.rb test/test_lease_nonfinite_prune.rb test/test_ref_grants.rb
+lib/atlas_pca/ledger_store.rb	test/test_ref_core_stores.rb test/test_intent_signed.rb test/test_ref_attestation_soft.rb test/test_ref_progress.rb
+lib/atlas_pca/less_ffi.rb	test/test_native_loader_order.rb test/test_less.rb test/test_pq_surface.rb test/test_agent_producer.rb
+lib/atlas_pca/llamaindex.rb	test/test_llamaindex_adapter.rb
+lib/atlas_pca/mcp.rb	test/test_ref_mcp.rb test/test_adapters_ai.rb test/test_real_sdks.rb
+lib/atlas_pca/mesh.rb	test/test_mesh.rb
+lib/atlas_pca/mesh_issue.rb	test/test_ref_mesh_issue.rb
+lib/atlas_pca/mesh_witness.rb	test/test_ref_core_mesh.rb test/test_ref_mesh_issue.rb test/test_private_file.rb test/test_ref_store_conformance.rb
+lib/atlas_pca/missing_context.rb	test/test_missing_context.rb
+lib/atlas_pca/mpc.rb	test/test_ref_decide.rb test/test_ref_mpc.rb test/test_ref_mpc_net_protocol.rb test/test_ref_mpc_ot.rb
+lib/atlas_pca/mpc_ec.rb	test/test_ref_mpc_ot.rb
+lib/atlas_pca/mpc_kem_ot.rb	test/test_ref_mpc_ot.rb
+lib/atlas_pca/mpc_libcrypto.rb	test/test_fndsa_native.rb test/test_ref_kem.rb test/test_ref_mpc_ot.rb
+lib/atlas_pca/mpc_lwe_ot.rb	test/test_native_loader_order.rb test/test_ref_mpc_endemic.rb test/test_ref_mpc.rb test/test_ref_mpc_net_ot.rb
+lib/atlas_pca/mpc_mascot.rb	test/test_ref_mpc_ot.rb
+lib/atlas_pca/mpc_net.rb	test/test_ref_mpc_net.rb test/test_ref_mpc_net_mesh.rb test/test_ref_mpc_net_protocol.rb test/test_ref_mpc_net_ot.rb
+lib/atlas_pca/mpc_net/certs.rb	test/test_private_file.rb test/test_ref_mpc_net_mesh.rb test/test_ref_mpc_net_protocol.rb
+lib/atlas_pca/mpc_net/clock.rb	test/test_ref_mpc_net_mesh.rb
+lib/atlas_pca/mpc_net/faults.rb	test/test_ref_mpc_net_mesh.rb
+lib/atlas_pca/mpc_net/gadget.rb	test/test_ref_mpc_net_protocol.rb
+lib/atlas_pca/mpc_net/launch_local.rb	test/test_ref_mpc_net_protocol.rb test/test_mpc_net_launch_port.rb
+lib/atlas_pca/mpc_net/mesh.rb	test/test_ref_mpc_net_mesh.rb test/test_nonfinite_clock.rb
+lib/atlas_pca/mpc_net/offline.rb	test/test_sigstore_bundle.rb
+lib/atlas_pca/mpc_net/ot_net.rb	test/test_ref_mpc_net_ot.rb
+lib/atlas_pca/mpc_net/party_main.rb	test/test_ref_mpc_net_protocol.rb
+lib/atlas_pca/mpc_net/protocol.rb	test/test_ref_mpc_net_protocol.rb
+lib/atlas_pca/mpc_ot.rb	test/test_ref_mpc_ot.rb
+lib/atlas_pca/mpc_spdz.rb	test/test_ref_mpc.rb test/test_ref_mpc_net_protocol.rb test/test_ref_mpc_ot.rb
+lib/atlas_pca/nl_approval.rb	test/test_ref_nl_approval.rb
+lib/atlas_pca/notary.rb	test/test_ref_notary.rb
+lib/atlas_pca/oauth.rb	test/test_ref_oauth.rb
+lib/atlas_pca/objective_risk.rb	test/test_ref_objective_risk.rb test/test_ref_sibling_ports.rb test/test_undo_coordinator.rb test/test_llamaindex_adapter.rb
+lib/atlas_pca/obligations.rb	test/test_obligations.rb
+lib/atlas_pca/oidc.rb	test/test_ref_oidc.rb test/test_nonfinite_clock.rb test/test_ref_oidc_java.rb test/test_ref_idjag.rb
+lib/atlas_pca/openai.rb	test/test_adapters_ai.rb test/test_real_sdks.rb test/test_ref_openai_agents.rb
+lib/atlas_pca/openai_agents.rb	test/test_ref_openai_agents.rb
+lib/atlas_pca/operations.rb	test/test_operations.rb test/test_middleware_options.rb test/test_store_conformance.rb test/test_nonfinite_clock.rb
+lib/atlas_pca/oprf.rb	test/test_ref_oprf.rb
+lib/atlas_pca/optimistic_adjudication.rb	test/test_ref_sibling_ports.rb
+lib/atlas_pca/otel.rb	test/test_ref_otel.rb
+lib/atlas_pca/passport.rb	test/test_passport.rb test/test_ref_passport.rb
+lib/atlas_pca/passport_api.rb	test/test_ref_passport.rb
+lib/atlas_pca/payments.rb	test/test_ref_payments.rb test/test_duplicate_member_sites.rb test/test_nonfinite_clock.rb
+lib/atlas_pca/payments_rails.rb	test/test_duplicate_member_sites.rb test/test_ref_payments.rb test/test_nonfinite_clock.rb
+lib/atlas_pca/payments_token.rb	test/test_duplicate_member_sites.rb test/test_ref_payments.rb test/test_nonfinite_clock.rb
+lib/atlas_pca/pca_grant.rb	test/test_pca_grant.rb
+lib/atlas_pca/plan_lifecycle.rb	test/test_plan_lifecycle.rb test/test_lease_nonfinite_prune.rb test/test_middleware_options.rb test/test_nonfinite_clock.rb
+lib/atlas_pca/policy_bridge.rb	test/test_ref_policy_bridge.rb
+lib/atlas_pca/policy_bridge_cel.rb	test/test_ref_policy_bridge.rb
+lib/atlas_pca/policy_ci.rb	test/test_ref_policy_ci.rb
+lib/atlas_pca/policy_classes.rb	test/test_policy_classes.rb
+lib/atlas_pca/policy_debug.rb	test/test_ref_policy_debug.rb
+lib/atlas_pca/policy_link.rb	test/test_policy_link.rb
+lib/atlas_pca/policy_sim.rb	test/test_ref_core_research.rb
+lib/atlas_pca/policy_templates.rb	test/test_policy_templates.rb test/test_ref_sibling_ports.rb
+lib/atlas_pca/policy_vm.rb	test/test_ref_decide.rb
+lib/atlas_pca/pq_quorum.rb	test/test_ref_pq_quorum.rb
+lib/atlas_pca/pq_threshold.rb	test/test_ref_pq_threshold.rb test/test_ref_pq_threshold_extra.rb test/test_pq_threshold_experimental.rb test/test_ref_frost_net.rb
+lib/atlas_pca/pq_threshold_experimental.rb	test/test_pq_threshold_experimental.rb test/test_ref_frost_net.rb test/test_ref_pq_threshold.rb test/test_ref_pq_threshold_extra.rb
+lib/atlas_pca/private_file.rb	test/test_private_file.rb
+lib/atlas_pca/progress.rb	test/test_ref_progress.rb
+lib/atlas_pca/prohibitions.rb	test/test_utf8_lone_surrogate.rb test/test_ref_prohibitions_contracts.rb
+lib/atlas_pca/protect.rb	test/test_protect.rb
+lib/atlas_pca/rack_middleware.rb	test/test_authorize.rb test/test_authorize_workflow.rb test/test_caveat_lang.rb test/test_decision.rb
+lib/atlas_pca/rag.rb	test/test_ref_rag.rb
+lib/atlas_pca/rails.rb	test/test_rails.rb
+lib/atlas_pca/ratchet.rb	test/test_ref_ratchet.rb
+lib/atlas_pca/ratchet_accumulator.rb	test/test_ref_ratchet.rb
+lib/atlas_pca/ratchet_group.rb	test/test_ed25519_mixed_order.rb test/test_ref_ratchet.rb
+lib/atlas_pca/reference_helpers.rb	test/test_reference_helpers.rb
+lib/atlas_pca/reference_names.rb	test/test_reference_names.rb
+lib/atlas_pca/reputation.rb	test/test_ref_reputation.rb
+lib/atlas_pca/revocation_staleness.rb	test/test_revocation_staleness.rb
+lib/atlas_pca/revoke.rb	test/test_ref_revoke.rb test/test_private_file.rb test/test_ref_rotate.rb
+lib/atlas_pca/risk.rb	test/test_nonfinite_clock.rb test/test_ref_sibling_ports.rb test/test_ref_ap2_binding.rb
+lib/atlas_pca/rotate.rb	test/test_ref_rotate.rb
+lib/atlas_pca/ruby_llm.rb	test/test_real_sdks.rb
+lib/atlas_pca/runtime_claim.rb	test/test_runtime_claim.rb
+lib/atlas_pca/safety_certificate.rb	test/test_ref_safety_certificate.rb
+lib/atlas_pca/sandbox.rb	test/test_ref_sandbox.rb test/test_sandbox_egress.rb test/test_ref_sandbox_wasm.rb test/test_nonfinite_clock.rb
+lib/atlas_pca/sandbox_egress.rb	test/test_sandbox_egress.rb test/test_ref_sibling_ports.rb test/test_nonfinite_clock.rb test/test_ref_sandbox_wasm.rb
+lib/atlas_pca/sandbox_wasm.rb	test/test_ref_sandbox_wasm.rb test/test_authorize.rb
+lib/atlas_pca/schema.rb	test/test_ref_schema.rb test/test_ref_actions_import.rb
+lib/atlas_pca/scim.rb	test/test_ref_scim.rb
+lib/atlas_pca/scitt.rb	test/test_ref_scitt.rb test/test_ref_sibling_ports.rb test/test_ref_openai_agents.rb test/test_ref_connectors.rb
+lib/atlas_pca/scitt_log.rb	test/test_ref_scitt.rb test/test_private_file.rb test/test_ref_actions_review.rb
+lib/atlas_pca/sdjwt.rb	test/test_duplicate_member_sites.rb test/test_ref_sdjwt.rb test/test_ref_sibling_ports.rb test/test_ref_openai_agents.rb
+lib/atlas_pca/semantic_threshold.rb	test/test_ref_semantic_threshold.rb test/test_ref_intent_misc2.rb test/test_surface_gaps.rb
+lib/atlas_pca/server_guard.rb	test/test_server_guard.rb test/test_ref_sibling_ports.rb
+lib/atlas_pca/siem.rb	test/test_ref_siem.rb test/test_ref_connect.rb
+lib/atlas_pca/signals.rb	test/test_ref_signals.rb test/test_nonfinite_clock.rb
+lib/atlas_pca/sigstore_bundle.rb	test/test_duplicate_member_sites.rb test/test_sigstore_bundle.rb
+lib/atlas_pca/spiffe.rb	test/test_ref_spiffe.rb test/test_nonfinite_clock.rb
+lib/atlas_pca/stepup.rb	test/test_stepup.rb test/test_ref_sibling_ports.rb test/test_ref_openai_agents.rb test/test_private_file.rb
+lib/atlas_pca/store_conformance.rb	test/test_store_conformance.rb test/test_ref_store_conformance.rb
+lib/atlas_pca/store_conformance_cli.rb	test/test_ref_store_conformance_cli.rb test/test_store_conformance_pca_state.rb
+lib/atlas_pca/store_conformance_crash.rb	test/test_ref_store_conformance_cli.rb
+lib/atlas_pca/store_conformance_load.rb	test/test_ref_store_conformance_cli.rb
+lib/atlas_pca/store_conformance_model.rb	test/test_ref_store_conformance.rb
+lib/atlas_pca/store_conformance_pca_state.rb	test/test_store_conformance_pca_state.rb test/test_ref_actions_import_pipeline.rb test/test_ref_actions_import_suggest.rb test/test_ref_progress.rb
+lib/atlas_pca/store_conformance_profiles.rb	test/test_ref_store_conformance.rb
+lib/atlas_pca/store_conformance_runner.rb	test/test_ref_store_conformance.rb test/test_ref_store_conformance_cli.rb
+lib/atlas_pca/store_errors.rb	test/test_bond_settlement.rb test/test_nonfinite_clock.rb
+lib/atlas_pca/taint.rb	test/test_ref_taint.rb
+lib/atlas_pca/testing.rb	test/test_ref_testing.rb test/test_testing_acceptance.rb test/test_authorize.rb test/test_decision.rb
+lib/atlas_pca/txn_tokens.rb	test/test_ref_txn_tokens.rb
+lib/atlas_pca/undo.rb	test/test_undo_stores.rb test/test_undo_coordinator.rb test/test_nonfinite_clock.rb test/test_ref_sibling_ports.rb
+lib/atlas_pca/undo_coordinator.rb	test/test_undo_coordinator.rb
+lib/atlas_pca/undo_stores.rb	test/test_undo_stores.rb test/test_undo_coordinator.rb test/test_ref_sibling_ports.rb test/test_nonfinite_clock.rb
+lib/atlas_pca/vc.rb	test/test_duplicate_member_sites.rb test/test_ref_vc.rb test/test_ref_sibling_ports.rb test/test_ref_openai_agents.rb
+lib/atlas_pca/vdf.rb	test/test_ref_vdf.rb
+lib/atlas_pca/verify_verdict.rb	test/test_ref_verify_verdict.rb
+lib/atlas_pca/wallet.rb	test/test_detmath.rb test/test_ref_wallet.rb test/test_nonfinite_clock.rb
+lib/atlas_pca/wallet_card.rb	test/test_ref_wallet.rb
+lib/atlas_pca/wallet_channel.rb	test/test_ref_wallet.rb test/test_ref_wallet_learner.rb
+lib/atlas_pca/wallet_delivery.rb	test/test_ref_wallet.rb
+lib/atlas_pca/wallet_handlers.rb	test/test_ref_wallet.rb
+lib/atlas_pca/wallet_population.rb	test/test_ref_wallet.rb test/test_ref_wallet_learner.rb
+lib/atlas_pca/wallet_pricing.rb	test/test_ref_wallet.rb
+lib/atlas_pca/webauthn.rb	test/test_duplicate_member_sites.rb test/test_ref_webauthn.rb test/test_ref_sibling_ports.rb test/test_ref_openai_agents.rb
+lib/atlas_pca/webbotauth.rb	test/test_ref_webbotauth.rb test/test_nonfinite_clock.rb test/test_strict_json_parsers.rb
+lib/atlas_pca/whatwg_url.rb	test/test_ada_idna.rb
+lib/atlas_pca/wire_checks.rb	test/test_wire_checks.rb
+lib/atlas_pca/zk.rb	test/test_ref_zk.rb
+lib/atlas_pca/zk_bundled.rb	test/test_ref_zk.rb
+lib/atlas_pca/zk_ceremony.rb	test/test_ref_zk_ceremony.rb test/test_ref_zk.rb
+lib/atlas_pca/zk_native.rb	test/test_ref_zk.rb test/test_zk_native.rb test/test_ref_fndsa.rb

@@ -1,0 +1,2208 @@
+{
+"lib/atlas_pca.rb": {
+"b": 572,
+"n": 7254,
+"p": 0.083,
+"u": 18.6
+},
+"lib/atlas_pca/a2a.rb": {
+"b": 421,
+"n": 899,
+"p": 0.032,
+"u": 4.5
+},
+"lib/atlas_pca/a2a_binding.rb": {
+"b": 541,
+"n": 3234,
+"p": 0.973
+},
+"lib/atlas_pca/a2a_card.rb": {
+"b": 479,
+"n": 29,
+"p": 1.0
+},
+"lib/atlas_pca/abe.rb": {
+"b": 541,
+"n": 1384,
+"p": 0.227,
+"u": 25.8
+},
+"lib/atlas_pca/abe_policy.rb": {
+"b": 475,
+"n": 446,
+"p": 0.27,
+"u": 27.5
+},
+"lib/atlas_pca/acp.rb": {
+"b": 554,
+"n": 3972,
+"p": 0.979
+},
+"lib/atlas_pca/action_schema_api.rb": {
+"b": 375,
+"n": 270,
+"p": 0.263,
+"u": 17.9
+},
+"lib/atlas_pca/actions.rb": {
+"b": 577,
+"n": 6177,
+"p": 0.015,
+"u": 10.5
+},
+"lib/atlas_pca/actions_approval_profiles.rb": {
+"b": 475,
+"n": 47,
+"p": 0.064,
+"u": 3
+},
+"lib/atlas_pca/actions_author.rb": {
+"b": 534,
+"n": 1776,
+"p": 0.955
+},
+"lib/atlas_pca/actions_build.rb": {
+"b": 577,
+"n": 679,
+"p": 0.97
+},
+"lib/atlas_pca/actions_builtin.rb": {
+"b": 490,
+"n": 124,
+"p": 0.83
+},
+"lib/atlas_pca/actions_builtin_data.rb": {
+"b": 490,
+"n": 124,
+"p": 0.83
+},
+"lib/atlas_pca/actions_compat.rb": {
+"b": 478,
+"n": 382,
+"p": 1.0
+},
+"lib/atlas_pca/actions_confirmation.rb": {
+"b": 378,
+"n": 405,
+"p": 0.574
+},
+"lib/atlas_pca/actions_derive.rb": {
+"b": 488,
+"n": 1482,
+"p": 0.97
+},
+"lib/atlas_pca/actions_diff.rb": {
+"b": 472,
+"n": 1605,
+"p": 0.63
+},
+"lib/atlas_pca/actions_effective.rb": {
+"b": 476,
+"n": 386,
+"p": 0.755
+},
+"lib/atlas_pca/actions_evolve.rb": {
+"b": 491,
+"n": 228,
+"p": 0.351,
+"u": 33.1
+},
+"lib/atlas_pca/actions_hosted.rb": {
+"b": 573,
+"n": 1364,
+"p": 0.965
+},
+"lib/atlas_pca/actions_idpattern.rb": {
+"b": 567,
+"n": 250,
+"p": 0.95
+},
+"lib/atlas_pca/actions_import_asyncapi.rb": {
+"b": 571,
+"n": 482,
+"p": 0.97
+},
+"lib/atlas_pca/actions_import_common.rb": {
+"b": 425,
+"n": 2840,
+"p": 0.874
+},
+"lib/atlas_pca/actions_import_eval.rb": {
+"b": 428,
+"n": 1406,
+"p": 0.964
+},
+"lib/atlas_pca/actions_import_graphql.rb": {
+"b": 571,
+"n": 1866,
+"p": 0.932
+},
+"lib/atlas_pca/actions_import_grpc.rb": {
+"b": 479,
+"n": 3001,
+"p": 0.935
+},
+"lib/atlas_pca/actions_import_jsonschema.rb": {
+"b": 474,
+"n": 168,
+"p": 0.994
+},
+"lib/atlas_pca/actions_import_jsre.rb": {
+"b": 486,
+"n": 1473,
+"p": 0.933
+},
+"lib/atlas_pca/actions_import_mcp.rb": {
+"b": 470,
+"n": 210,
+"p": 0.98
+},
+"lib/atlas_pca/actions_import_model.rb": {
+"b": 397,
+"n": 584,
+"p": 0.955
+},
+"lib/atlas_pca/actions_import_openapi.rb": {
+"b": 491,
+"n": 1047,
+"p": 0.913
+},
+"lib/atlas_pca/actions_import_pipeline.rb": {
+"b": 391,
+"n": 158,
+"p": 0.985
+},
+"lib/atlas_pca/actions_import_rules_data.rb": {
+"b": 391,
+"n": 158,
+"p": 0.985
+},
+"lib/atlas_pca/actions_import_suggest.rb": {
+"b": 524,
+"n": 1985,
+"p": 0.952
+},
+"lib/atlas_pca/actions_lint.rb": {
+"b": 524,
+"n": 1984,
+"p": 0.937
+},
+"lib/atlas_pca/actions_pack.rb": {
+"b": 386,
+"n": 455,
+"p": 0.185,
+"u": 13.6
+},
+"lib/atlas_pca/actions_registry.rb": {
+"b": 619,
+"n": 2351,
+"p": 0.013,
+"u": 10.1
+},
+"lib/atlas_pca/actions_render.rb": {
+"b": 441,
+"n": 282,
+"p": 1.0
+},
+"lib/atlas_pca/actions_review.rb": {
+"b": 456,
+"n": 861,
+"p": 0.97
+},
+"lib/atlas_pca/actions_rules.rb": {
+"b": 552,
+"n": 4262,
+"p": 0.964
+},
+"lib/atlas_pca/actions_selector.rb": {
+"b": 427,
+"n": 176,
+"p": 1.0
+},
+"lib/atlas_pca/actions_sync.rb": {
+"b": 478,
+"n": 76,
+"p": 1.0
+},
+"lib/atlas_pca/actions_templates.rb": {
+"b": 478,
+"n": 76,
+"p": 1.0
+},
+"lib/atlas_pca/actions_templates_data.rb": {
+"b": 478,
+"n": 76,
+"p": 1.0
+},
+"lib/atlas_pca/actions_test_runner.rb": {
+"b": 566,
+"n": 1140,
+"p": 0.94
+},
+"lib/atlas_pca/actions_transparency.rb": {
+"b": 564,
+"n": 82,
+"p": 0.756
+},
+"lib/atlas_pca/actions_undo.rb": {
+"b": 579,
+"n": 427,
+"p": 0.993
+},
+"lib/atlas_pca/actions_yaml_emit.rb": {
+"b": 545,
+"n": 2133,
+"p": 0.98
+},
+"lib/atlas_pca/actions_yaml_load.rb": {
+"b": 588,
+"n": 811,
+"p": 0.94
+},
+"lib/atlas_pca/ada_idna.rb": {
+"b": 495,
+"n": 160,
+"p": 0.894
+},
+"lib/atlas_pca/adapters.rb": {
+"b": 598,
+"n": 712,
+"p": 0.96
+},
+"lib/atlas_pca/agent.rb": {
+"b": 450,
+"n": 1663,
+"p": 0.142,
+"u": 17.7
+},
+"lib/atlas_pca/agent_native.rb": {
+"b": 477,
+"n": 2927,
+"p": 0.223,
+"u": 22.3
+},
+"lib/atlas_pca/agentcard.rb": {
+"b": 486,
+"n": 1621,
+"p": 0.98
+},
+"lib/atlas_pca/agentcard_card.rb": {
+"b": 387,
+"n": 1411,
+"p": 0.92
+},
+"lib/atlas_pca/aggsig.rb": {
+"b": 512,
+"n": 1618,
+"p": 0.285,
+"u": 29.3
+},
+"lib/atlas_pca/analyzer.rb": {
+"b": 573,
+"n": 14,
+"p": 1.0
+},
+"lib/atlas_pca/analyzer_core.rb": {
+"b": 518,
+"n": 3061,
+"p": 0.983
+},
+"lib/atlas_pca/analyzer_coverage.rb": {
+"b": 574,
+"n": 2403,
+"p": 0.977
+},
+"lib/atlas_pca/analyzer_exposure.rb": {
+"b": 573,
+"n": 2254,
+"p": 0.975
+},
+"lib/atlas_pca/analyzer_js.rb": {
+"b": 580,
+"n": 923,
+"p": 0.727
+},
+"lib/atlas_pca/analyzer_narrowing.rb": {
+"b": 470,
+"n": 894,
+"p": 1.0
+},
+"lib/atlas_pca/analyzer_residual.rb": {
+"b": 477,
+"n": 3527,
+"p": 0.987
+},
+"lib/atlas_pca/analyzer_validate.rb": {
+"b": 544,
+"n": 1770,
+"p": 0.973
+},
+"lib/atlas_pca/anthropic.rb": {
+"b": 391,
+"n": 134,
+"p": 1.0
+},
+"lib/atlas_pca/ap2.rb": {
+"b": 509,
+"n": 1895,
+"p": 0.952
+},
+"lib/atlas_pca/ap2_chain.rb": {
+"b": 430,
+"n": 1521,
+"p": 1.0
+},
+"lib/atlas_pca/ap2_mandates.rb": {
+"b": 508,
+"n": 2824,
+"p": 0.983
+},
+"lib/atlas_pca/ap2_pca.rb": {
+"b": 483,
+"n": 1749,
+"p": 0.995
+},
+"lib/atlas_pca/approval.rb": {
+"b": 499,
+"n": 1289,
+"p": 0.022,
+"u": 5.6
+},
+"lib/atlas_pca/approval_channels.rb": {
+"b": 576,
+"n": 680,
+"p": 0.306,
+"u": 37.1
+},
+"lib/atlas_pca/approvals.rb": {
+"b": 365,
+"n": 679,
+"p": 0.531
+},
+"lib/atlas_pca/arg_provenance.rb": {
+"b": 610,
+"n": 2140,
+"p": 0.011,
+"u": 8.9
+},
+"lib/atlas_pca/assurance.rb": {
+"b": 374,
+"n": 1116,
+"p": 0.013,
+"u": 3.1
+},
+"lib/atlas_pca/atomic_kv.rb": {
+"b": 585,
+"n": 253,
+"p": 0.02,
+"u": 14.7
+},
+"lib/atlas_pca/attest.rb": {
+"b": 463,
+"n": 734,
+"p": 0.018,
+"u": 6.2
+},
+"lib/atlas_pca/attest/amd.rb": {
+"b": 576,
+"n": 2035,
+"p": 0.044,
+"u": 7.7
+},
+"lib/atlas_pca/attest/azure.rb": {
+"b": 524,
+"n": 1779,
+"p": 0.02,
+"u": 5.5
+},
+"lib/atlas_pca/attest/cert.rb": {
+"b": 578,
+"n": 1340,
+"p": 0.019,
+"u": 12.7
+},
+"lib/atlas_pca/attest/common.rb": {
+"b": 438,
+"n": 2031,
+"p": 0.055,
+"u": 15.6
+},
+"lib/atlas_pca/attest/der.rb": {
+"b": 486,
+"n": 2117,
+"p": 0.018,
+"u": 6.7
+},
+"lib/atlas_pca/attest/gcp.rb": {
+"b": 572,
+"n": 1722,
+"p": 0.026,
+"u": 7.5
+},
+"lib/atlas_pca/attest/intel.rb": {
+"b": 542,
+"n": 4483,
+"p": 0.022,
+"u": 8.9
+},
+"lib/atlas_pca/attest/nvidia.rb": {
+"b": 546,
+"n": 2790,
+"p": 0.014,
+"u": 9.4
+},
+"lib/atlas_pca/attest/ocsp.rb": {
+"b": 490,
+"n": 2833,
+"p": 0.228,
+"u": 28.1
+},
+"lib/atlas_pca/attest/xml.rb": {
+"b": 528,
+"n": 1093,
+"p": 0.024,
+"u": 6.3
+},
+"lib/atlas_pca/attest_allowlist.rb": {
+"b": 508,
+"n": 2434,
+"p": 0.209,
+"u": 21.5
+},
+"lib/atlas_pca/attest_eat.rb": {
+"b": 520,
+"n": 2997,
+"p": 0.964
+},
+"lib/atlas_pca/attest_eat_admission.rb": {
+"b": 567,
+"n": 565,
+"p": 0.96
+},
+"lib/atlas_pca/attest_eat_common.rb": {
+"b": 578,
+"n": 219,
+"p": 0.94
+},
+"lib/atlas_pca/attest_eat_pqcosign.rb": {
+"b": 554,
+"n": 762,
+"p": 0.98
+},
+"lib/atlas_pca/attest_maa.rb": {
+"b": 496,
+"n": 2190,
+"p": 0.169,
+"u": 17.4
+},
+"lib/atlas_pca/attest_maa_pins_data.rb": {
+"b": 392,
+"n": 18,
+"p": 0.111,
+"u": 3
+},
+"lib/atlas_pca/attest_nvidia.rb": {
+"b": 393,
+"n": 642,
+"p": 0.198,
+"u": 14.8
+},
+"lib/atlas_pca/attest_pq_software.rb": {
+"b": 568,
+"n": 702,
+"p": 0.162,
+"u": 18.5
+},
+"lib/atlas_pca/attest_puf.rb": {
+"b": 500,
+"n": 1521,
+"p": 0.194,
+"u": 18.5
+},
+"lib/atlas_pca/attest_vendors.rb": {
+"b": 481,
+"n": 348,
+"p": 0.083,
+"u": 8.2
+},
+"lib/atlas_pca/attestation.rb": {
+"b": 484,
+"n": 2616,
+"p": 0.235,
+"u": 22.7
+},
+"lib/atlas_pca/authorize.rb": {
+"b": 551,
+"n": 7221,
+"p": 0.034,
+"u": 28.4
+},
+"lib/atlas_pca/authzen.rb": {
+"b": 452,
+"n": 2066,
+"p": 0.988
+},
+"lib/atlas_pca/bbs.rb": {
+"b": 449,
+"n": 978,
+"p": 0.203,
+"u": 17.3
+},
+"lib/atlas_pca/bbs_credential.rb": {
+"b": 475,
+"n": 446,
+"p": 0.27,
+"u": 27.5
+},
+"lib/atlas_pca/beacons.rb": {
+"b": 570,
+"n": 470,
+"p": 0.004,
+"u": 8.2
+},
+"lib/atlas_pca/beacons_api.rb": {
+"b": 491,
+"n": 664,
+"p": 0.151,
+"u": 14.9
+},
+"lib/atlas_pca/bls12.rb": {
+"b": 498,
+"n": 823,
+"p": 0.21,
+"u": 21.5
+},
+"lib/atlas_pca/blueprint.rb": {
+"b": 578,
+"n": 642,
+"p": 0.017,
+"u": 6.8
+},
+"lib/atlas_pca/bond_pool.rb": {
+"b": 576,
+"n": 357,
+"p": 0.232,
+"u": 29.5
+},
+"lib/atlas_pca/bond_settlement.rb": {
+"b": 521,
+"n": 1890,
+"p": 0.248,
+"u": 28.3
+},
+"lib/atlas_pca/bond_store.rb": {
+"b": 572,
+"n": 944,
+"p": 0.13,
+"u": 20.3
+},
+"lib/atlas_pca/break_glass.rb": {
+"b": 605,
+"n": 576,
+"p": 0.01,
+"u": 8.8
+},
+"lib/atlas_pca/budget_forecast.rb": {
+"b": 567,
+"n": 157,
+"p": 0.14,
+"u": 17.3
+},
+"lib/atlas_pca/budget_ledger.rb": {
+"b": 536,
+"n": 1274,
+"p": 0.21,
+"u": 25.3
+},
+"lib/atlas_pca/catalog.rb": {
+"b": 497,
+"n": 441,
+"p": 0.306,
+"u": 29.2
+},
+"lib/atlas_pca/catalog_builtin.rb": {
+"b": 568,
+"n": 767,
+"p": 0.012,
+"u": 7.8
+},
+"lib/atlas_pca/caveat_lang.rb": {
+"b": 488,
+"n": 3306,
+"p": 0.014,
+"u": 6.1
+},
+"lib/atlas_pca/chain_compact.rb": {
+"b": 568,
+"n": 721,
+"p": 0.139,
+"u": 16.9
+},
+"lib/atlas_pca/ciba.rb": {
+"b": 419,
+"n": 4086,
+"p": 0.983
+},
+"lib/atlas_pca/ciba_conformance.rb": {
+"b": 590,
+"n": 738,
+"p": 0.99
+},
+"lib/atlas_pca/collation.rb": {
+"b": 498,
+"n": 85,
+"p": 0.871
+},
+"lib/atlas_pca/compliance.rb": {
+"b": 534,
+"n": 2865,
+"p": 0.966
+},
+"lib/atlas_pca/connect.rb": {
+"b": 528,
+"n": 3629,
+"p": 0.895
+},
+"lib/atlas_pca/connect_replay.rb": {
+"b": 406,
+"n": 702,
+"p": 0.323,
+"u": 26.3
+},
+"lib/atlas_pca/connectors.rb": {
+"b": 567,
+"n": 2385,
+"p": 0.562
+},
+"lib/atlas_pca/console.rb": {
+"b": 483,
+"n": 580,
+"p": 0.295,
+"u": 27.8
+},
+"lib/atlas_pca/contracts.rb": {
+"b": 569,
+"n": 1845,
+"p": 0.03,
+"u": 9.3
+},
+"lib/atlas_pca/control_evals.rb": {
+"b": 525,
+"n": 1384,
+"p": 0.229,
+"u": 25.3
+},
+"lib/atlas_pca/control_evals_example.rb": {
+"b": 578,
+"n": 519,
+"p": 0.185,
+"u": 22.6
+},
+"lib/atlas_pca/core_small.rb": {
+"b": 385,
+"n": 515,
+"p": 0.12,
+"u": 9.9
+},
+"lib/atlas_pca/dataflow.rb": {
+"b": 568,
+"n": 2895,
+"p": 0.903,
+"c": 2.9,
+"f": 295
+},
+"lib/atlas_pca/decision.rb": {
+"b": 514,
+"n": 1405,
+"p": 0.031,
+"u": 8.9
+},
+"lib/atlas_pca/detmath.rb": {
+"b": 478,
+"n": 443,
+"p": 0.84
+},
+"lib/atlas_pca/discovery.rb": {
+"b": 572,
+"n": 588,
+"p": 0.211,
+"u": 27.7
+},
+"lib/atlas_pca/dlp.rb": {
+"b": 569,
+"n": 461,
+"p": 0.193,
+"u": 21.9
+},
+"lib/atlas_pca/doctor.rb": {
+"b": 459,
+"n": 3893,
+"p": 0.953
+},
+"lib/atlas_pca/dpop.rb": {
+"b": 529,
+"n": 1404,
+"p": 0.943
+},
+"lib/atlas_pca/durable_open.rb": {
+"b": 572,
+"n": 20,
+"p": 0.25,
+"u": 35.9
+},
+"lib/atlas_pca/durable_state.rb": {
+"b": 512,
+"n": 3288,
+"p": 0.228,
+"u": 24.3,
+"c": 3.5,
+"f": 351
+},
+"lib/atlas_pca/entropy.rb": {
+"b": 440,
+"n": 1810,
+"p": 0.159,
+"u": 14.1
+},
+"lib/atlas_pca/erc7715.rb": {
+"b": 400,
+"n": 717,
+"p": 1.0
+},
+"lib/atlas_pca/escalation.rb": {
+"b": 410,
+"n": 659,
+"p": 0.012,
+"u": 4.5
+},
+"lib/atlas_pca/events.rb": {
+"b": 570,
+"n": 947,
+"p": 0.973
+},
+"lib/atlas_pca/evidence.rb": {
+"b": 564,
+"n": 1482,
+"p": 0.97,
+"t": 144
+},
+"lib/atlas_pca/evidence_cli.rb": {
+"b": 482,
+"n": 371,
+"p": 1.0,
+"t": 23
+},
+"lib/atlas_pca/evidence_verify.rb": {
+"b": 495,
+"n": 4309,
+"p": 0.934,
+"t": 294
+},
+"lib/atlas_pca/explain.rb": {
+"b": 506,
+"n": 3383,
+"p": 0.951
+},
+"lib/atlas_pca/explain_js.rb": {
+"b": 481,
+"n": 785,
+"p": 0.96
+},
+"lib/atlas_pca/facade.rb": {
+"b": 568,
+"n": 767,
+"p": 0.012,
+"u": 7.8
+},
+"lib/atlas_pca/fame.rb": {
+"b": 579,
+"n": 648,
+"p": 0.096,
+"u": 12.1
+},
+"lib/atlas_pca/fdlibm_pow.rb": {
+"b": 568,
+"n": 803,
+"p": 0.99
+},
+"lib/atlas_pca/fetch.rb": {
+"b": 525,
+"n": 1267,
+"p": 0.978
+},
+"lib/atlas_pca/fhe.rb": {
+"b": 564,
+"n": 955,
+"p": 1.0
+},
+"lib/atlas_pca/fndsa.rb": {
+"b": 485,
+"n": 360,
+"p": 0.232,
+"u": 20.4
+},
+"lib/atlas_pca/fndsa_native.rb": {
+"b": 485,
+"n": 360,
+"p": 0.232,
+"u": 20.4
+},
+"lib/atlas_pca/forbid_certificate.rb": {
+"b": 572,
+"n": 622,
+"p": 0.024,
+"u": 8.3
+},
+"lib/atlas_pca/fresh_at.rb": {
+"b": 568,
+"n": 484,
+"p": 0.023,
+"u": 7.6
+},
+"lib/atlas_pca/frontier_signals.rb": {
+"b": 578,
+"n": 237,
+"p": 0.072,
+"u": 11.7
+},
+"lib/atlas_pca/frost.rb": {
+"b": 581,
+"n": 1212,
+"p": 0.293,
+"u": 37.4,
+"t": 276
+},
+"lib/atlas_pca/frost_dkg.rb": {
+"b": 455,
+"n": 1756,
+"p": 0.173,
+"u": 18.0,
+"t": 131
+},
+"lib/atlas_pca/frost_dkg_channel.rb": {
+"b": 566,
+"n": 1227,
+"p": 0.162,
+"u": 26.6,
+"t": 110
+},
+"lib/atlas_pca/frost_dkg_tls.rb": {
+"b": 562,
+"n": 572,
+"p": 0.96,
+"t": 75
+},
+"lib/atlas_pca/frost_net.rb": {
+"b": 582,
+"n": 2119,
+"p": 0.147,
+"u": 20.2,
+"t": 217
+},
+"lib/atlas_pca/frost_net_http.rb": {
+"b": 393,
+"n": 462,
+"p": 0.975,
+"t": 103
+},
+"lib/atlas_pca/frost_nonce_store.rb": {
+"b": 474,
+"n": 420,
+"p": 0.381,
+"u": 34.7,
+"t": 47
+},
+"lib/atlas_pca/frost_pq_api.rb": {
+"b": 391,
+"n": 483,
+"p": 0.224,
+"u": 19.7,
+"t": 25
+},
+"lib/atlas_pca/gateway.rb": {
+"b": 479,
+"n": 3630,
+"p": 0.976
+},
+"lib/atlas_pca/gnap.rb": {
+"b": 464,
+"n": 4262,
+"p": 0.97
+},
+"lib/atlas_pca/goal_bench.rb": {
+"b": 539,
+"n": 2061,
+"p": 0.18,
+"u": 22.5
+},
+"lib/atlas_pca/goal_binding.rb": {
+"b": 482,
+"n": 108,
+"p": 0.981
+},
+"lib/atlas_pca/goal_card.rb": {
+"b": 410,
+"n": 723,
+"p": 0.286,
+"u": 22.1
+},
+"lib/atlas_pca/goal_codec.rb": {
+"b": 526,
+"n": 2333,
+"p": 0.943
+},
+"lib/atlas_pca/goal_compiler.rb": {
+"b": 650,
+"n": 318,
+"p": 0.95
+},
+"lib/atlas_pca/goal_crc.rb": {
+"b": 375,
+"n": 440,
+"p": 0.66
+},
+"lib/atlas_pca/goal_digests.rb": {
+"b": 539,
+"n": 44,
+"p": 0.773
+},
+"lib/atlas_pca/goal_disambiguate.rb": {
+"b": 565,
+"n": 402,
+"p": 0.423,
+"u": 51.7
+},
+"lib/atlas_pca/goal_drift.rb": {
+"b": 569,
+"n": 421,
+"p": 0.96
+},
+"lib/atlas_pca/goal_error.rb": {
+"b": 576,
+"n": 3,
+"p": 1.0
+},
+"lib/atlas_pca/goal_examples.rb": {
+"b": 436,
+"n": 1900,
+"p": 0.296,
+"u": 26.3
+},
+"lib/atlas_pca/goal_fmt.rb": {
+"b": 481,
+"n": 225,
+"p": 0.716
+},
+"lib/atlas_pca/goal_interpret.rb": {
+"b": 546,
+"n": 2416,
+"p": 0.424,
+"u": 48.3
+},
+"lib/atlas_pca/goal_js.rb": {
+"b": 570,
+"n": 733,
+"p": 0.56
+},
+"lib/atlas_pca/goal_kernel.rb": {
+"b": 461,
+"n": 3772,
+"p": 0.985
+},
+"lib/atlas_pca/goal_legacy.rb": {
+"b": 598,
+"n": 515,
+"p": 0.97
+},
+"lib/atlas_pca/goal_normalize.rb": {
+"b": 561,
+"n": 173,
+"p": 0.41,
+"u": 48.7
+},
+"lib/atlas_pca/goal_nversion.rb": {
+"b": 491,
+"n": 885,
+"p": 0.469,
+"u": 44.6
+},
+"lib/atlas_pca/goal_ontologies.rb": {
+"b": 482,
+"n": 27,
+"p": 0.296,
+"u": 22.9
+},
+"lib/atlas_pca/goal_ontologies_data.rb": {
+"b": 482,
+"n": 27,
+"p": 0.296,
+"u": 22.9
+},
+"lib/atlas_pca/goal_ontology.rb": {
+"b": 525,
+"n": 4385,
+"p": 0.683
+},
+"lib/atlas_pca/goal_precedent.rb": {
+"b": 575,
+"n": 734,
+"p": 0.99
+},
+"lib/atlas_pca/goal_refsem.rb": {
+"b": 449,
+"n": 1245,
+"p": 0.527
+},
+"lib/atlas_pca/goal_review.rb": {
+"b": 480,
+"n": 2159,
+"p": 0.979
+},
+"lib/atlas_pca/goal_roundtrip.rb": {
+"b": 411,
+"n": 501,
+"p": 0.985
+},
+"lib/atlas_pca/goal_selectors.rb": {
+"b": 548,
+"n": 2242,
+"p": 0.084,
+"u": 9.9
+},
+"lib/atlas_pca/goal_sign.rb": {
+"b": 490,
+"n": 143,
+"p": 1.0
+},
+"lib/atlas_pca/grants.rb": {
+"b": 448,
+"n": 2072,
+"p": 0.913
+},
+"lib/atlas_pca/grants_list.rb": {
+"b": 569,
+"n": 398,
+"p": 1.0
+},
+"lib/atlas_pca/grants_service.rb": {
+"b": 557,
+"n": 2761,
+"p": 0.979
+},
+"lib/atlas_pca/grants_shadow.rb": {
+"b": 409,
+"n": 912,
+"p": 0.985
+},
+"lib/atlas_pca/ha.rb": {
+"b": 519,
+"n": 1221,
+"p": 0.144,
+"u": 14.7
+},
+"lib/atlas_pca/harness.rb": {
+"b": 407,
+"n": 844,
+"p": 0.935
+},
+"lib/atlas_pca/hash_suite.rb": {
+"b": 565,
+"n": 235,
+"p": 0.123,
+"u": 15.5
+},
+"lib/atlas_pca/idjag.rb": {
+"b": 484,
+"n": 933,
+"p": 0.98
+},
+"lib/atlas_pca/immune.rb": {
+"b": 533,
+"n": 1406,
+"p": 0.301,
+"u": 32.1
+},
+"lib/atlas_pca/intent_artifacts.rb": {
+"b": 482,
+"n": 685,
+"p": 0.201,
+"u": 18.6,
+"t": 246
+},
+"lib/atlas_pca/intent_classifier.rb": {
+"b": 481,
+"n": 562,
+"p": 1.0,
+"t": 41
+},
+"lib/atlas_pca/intent_clopper.rb": {
+"b": 490,
+"n": 521,
+"p": 0.461,
+"u": 45.0,
+"t": 118
+},
+"lib/atlas_pca/intent_compilers.rb": {
+"b": 573,
+"n": 1196,
+"p": 0.809,
+"t": 210
+},
+"lib/atlas_pca/intent_effects.rb": {
+"b": 481,
+"n": 502,
+"p": 0.974,
+"t": 168
+},
+"lib/atlas_pca/intent_frames.rb": {
+"b": 555,
+"n": 689,
+"p": 0.993,
+"t": 55
+},
+"lib/atlas_pca/intent_history.rb": {
+"b": 361,
+"n": 624,
+"p": 0.038,
+"u": 5.8,
+"t": 32
+},
+"lib/atlas_pca/intent_jit.rb": {
+"b": 583,
+"n": 566,
+"p": 0.924,
+"t": 20
+},
+"lib/atlas_pca/intent_layers.rb": {
+"b": 1116,
+"n": 279,
+"p": 0.004,
+"u": 6.0,
+"t": 18
+},
+"lib/atlas_pca/intent_layers_wallet.rb": {
+"b": 517,
+"n": 690,
+"p": 0.985,
+"t": 48
+},
+"lib/atlas_pca/intent_learner.rb": {
+"b": 545,
+"n": 3211,
+"p": 0.976,
+"t": 147
+},
+"lib/atlas_pca/intent_map.rb": {
+"b": 874,
+"n": 373,
+"p": 0.993,
+"t": 100
+},
+"lib/atlas_pca/intent_map_commit.rb": {
+"b": 471,
+"n": 234,
+"p": 1.0,
+"t": 9
+},
+"lib/atlas_pca/intent_mapkit.rb": {
+"b": 537,
+"n": 1258,
+"p": 0.995,
+"t": 109
+},
+"lib/atlas_pca/intent_metrics.rb": {
+"b": 580,
+"n": 314,
+"p": 1.0,
+"t": 15
+},
+"lib/atlas_pca/intent_multi.rb": {
+"b": 517,
+"n": 551,
+"p": 0.991,
+"t": 70
+},
+"lib/atlas_pca/intent_multi_agg.rb": {
+"b": 461,
+"n": 749,
+"p": 0.995,
+"t": 45
+},
+"lib/atlas_pca/intent_omega.rb": {
+"b": 474,
+"n": 1872,
+"p": 0.953,
+"t": 392
+},
+"lib/atlas_pca/intent_policy.rb": {
+"b": 495,
+"n": 182,
+"p": 0.995,
+"t": 34
+},
+"lib/atlas_pca/intent_profile.rb": {
+"b": 558,
+"n": 1229,
+"p": 0.989,
+"t": 167
+},
+"lib/atlas_pca/intent_provenance.rb": {
+"b": 521,
+"n": 209,
+"p": 0.986,
+"t": 21
+},
+"lib/atlas_pca/intent_ramp.rb": {
+"b": 585,
+"n": 350,
+"p": 0.997,
+"t": 68
+},
+"lib/atlas_pca/intent_refine.rb": {
+"b": 472,
+"n": 1000,
+"p": 1.0,
+"t": 57
+},
+"lib/atlas_pca/intent_region.rb": {
+"b": 532,
+"n": 320,
+"p": 0.997,
+"t": 20
+},
+"lib/atlas_pca/intent_render.rb": {
+"b": 520,
+"n": 1446,
+"p": 0.994,
+"t": 107
+},
+"lib/atlas_pca/intent_required.rb": {
+"b": 477,
+"n": 537,
+"p": 0.134,
+"u": 11.6,
+"t": 58
+},
+"lib/atlas_pca/intent_runtime.rb": {
+"b": 482,
+"n": 766,
+"p": 0.966,
+"t": 99
+},
+"lib/atlas_pca/intent_schema.rb": {
+"b": 600,
+"n": 772,
+"p": 0.967,
+"t": 102
+},
+"lib/atlas_pca/intent_signed.rb": {
+"b": 483,
+"n": 806,
+"p": 0.972,
+"t": 176
+},
+"lib/atlas_pca/intent_slots.rb": {
+"b": 505,
+"n": 148,
+"p": 1.0,
+"t": 3
+},
+"lib/atlas_pca/intent_statement.rb": {
+"b": 507,
+"n": 455,
+"p": 0.98,
+"t": 46
+},
+"lib/atlas_pca/intent_trajectory.rb": {
+"b": 514,
+"n": 829,
+"p": 0.989,
+"t": 114
+},
+"lib/atlas_pca/intent_ux.rb": {
+"b": 504,
+"n": 710,
+"p": 0.995,
+"t": 24
+},
+"lib/atlas_pca/intent_v2.rb": {
+"b": 985,
+"n": 12376,
+"p": 0.02,
+"u": 24.2,
+"t": 1404
+},
+"lib/atlas_pca/intent_wb.rb": {
+"b": 1012,
+"n": 5440,
+"p": 0.031,
+"u": 11.8,
+"t": 235
+},
+"lib/atlas_pca/intent_witnesses.rb": {
+"b": 511,
+"n": 366,
+"p": 0.997,
+"t": 12
+},
+"lib/atlas_pca/intent_world.rb": {
+"b": 511,
+"n": 304,
+"p": 0.987,
+"t": 51
+},
+"lib/atlas_pca/invariants.rb": {
+"b": 567,
+"n": 2065,
+"p": 0.947
+},
+"lib/atlas_pca/jose.rb": {
+"b": 467,
+"n": 1850,
+"p": 0.662
+},
+"lib/atlas_pca/js_compat.rb": {
+"b": 573,
+"n": 749,
+"p": 0.476,
+"u": 58.8
+},
+"lib/atlas_pca/k3.rb": {
+"b": 530,
+"n": 1779,
+"p": 0.029,
+"u": 9.1
+},
+"lib/atlas_pca/k4.rb": {
+"b": 568,
+"n": 907,
+"p": 0.01,
+"u": 5.4
+},
+"lib/atlas_pca/kem.rb": {
+"b": 566,
+"n": 731,
+"p": 0.146,
+"u": 17.6
+},
+"lib/atlas_pca/langchain.rb": {
+"b": 483,
+"n": 43,
+"p": 1.0
+},
+"lib/atlas_pca/lease.rb": {
+"b": 577,
+"n": 1206,
+"p": 0.003,
+"u": 7.0
+},
+"lib/atlas_pca/ledger.rb": {
+"b": 1095,
+"n": 743,
+"p": 0.024,
+"u": 32.6
+},
+"lib/atlas_pca/ledger_sign.rb": {
+"b": 564,
+"n": 39,
+"p": 0.051,
+"u": 7.5
+},
+"lib/atlas_pca/ledger_store.rb": {
+"b": 513,
+"n": 1256,
+"p": 0.245,
+"u": 26.2
+},
+"lib/atlas_pca/less_ffi.rb": {
+"b": 485,
+"n": 318,
+"p": 0.173,
+"u": 17.1
+},
+"lib/atlas_pca/llamaindex.rb": {
+"b": 483,
+"n": 43,
+"p": 1.0
+},
+"lib/atlas_pca/mcp.rb": {
+"b": 542,
+"n": 3152,
+"p": 0.844
+},
+"lib/atlas_pca/mesh.rb": {
+"b": 1001,
+"n": 2543,
+"p": 0.024,
+"u": 33.9
+},
+"lib/atlas_pca/mesh_issue.rb": {
+"b": 519,
+"n": 2008,
+"p": 0.105,
+"u": 12.0
+},
+"lib/atlas_pca/mesh_witness.rb": {
+"b": 572,
+"n": 975,
+"p": 0.251,
+"u": 30.9
+},
+"lib/atlas_pca/missing_context.rb": {
+"b": 486,
+"n": 681,
+"p": 0.009,
+"u": 4.5
+},
+"lib/atlas_pca/mpc.rb": {
+"b": 483,
+"n": 1034,
+"p": 0.97,
+"t": 266
+},
+"lib/atlas_pca/mpc_ec.rb": {
+"b": 580,
+"n": 603,
+"p": 1.0,
+"t": 195
+},
+"lib/atlas_pca/mpc_kem_ot.rb": {
+"b": 415,
+"n": 998,
+"p": 1.0,
+"t": 238
+},
+"lib/atlas_pca/mpc_libcrypto.rb": {
+"b": 493,
+"n": 1239,
+"p": 0.453,
+"u": 39.5,
+"t": 177
+},
+"lib/atlas_pca/mpc_lwe_ot.rb": {
+"b": 476,
+"n": 848,
+"p": 0.222,
+"u": 19.1,
+"t": 270
+},
+"lib/atlas_pca/mpc_mascot.rb": {
+"b": 421,
+"n": 711,
+"p": 1.0,
+"t": 95
+},
+"lib/atlas_pca/mpc_net.rb": {
+"b": 573,
+"n": 1350,
+"p": 1.0,
+"t": 362
+},
+"lib/atlas_pca/mpc_net/certs.rb": {
+"b": 567,
+"n": 209,
+"p": 1.0,
+"t": 57
+},
+"lib/atlas_pca/mpc_net/clock.rb": {
+"b": 567,
+"n": 104,
+"p": 1.0,
+"t": 45
+},
+"lib/atlas_pca/mpc_net/faults.rb": {
+"b": 555,
+"n": 566,
+"p": 1.0,
+"t": 52
+},
+"lib/atlas_pca/mpc_net/forensics.rb": {
+"b": 568,
+"n": 156,
+"p": 1.0,
+"t": 14
+},
+"lib/atlas_pca/mpc_net/gadget.rb": {
+"b": 399,
+"n": 339,
+"p": 1.0,
+"t": 30
+},
+"lib/atlas_pca/mpc_net/launch_local.rb": {
+"b": 497,
+"n": 504,
+"p": 1.0,
+"t": 53
+},
+"lib/atlas_pca/mpc_net/mesh.rb": {
+"b": 1104,
+"n": 1486,
+"p": 1.0,
+"t": 124
+},
+"lib/atlas_pca/mpc_net/offline.rb": {
+"b": 566,
+"n": 1259,
+"p": 1.0,
+"t": 123
+},
+"lib/atlas_pca/mpc_net/ot_net.rb": {
+"b": 573,
+"n": 527,
+"p": 1.0,
+"t": 45
+},
+"lib/atlas_pca/mpc_net/party_main.rb": {
+"b": 479,
+"n": 608,
+"p": 1.0,
+"t": 31
+},
+"lib/atlas_pca/mpc_net/protocol.rb": {
+"b": 589,
+"n": 2045,
+"p": 1.0,
+"t": 175
+},
+"lib/atlas_pca/mpc_ot.rb": {
+"b": 480,
+"n": 1574,
+"p": 1.0,
+"t": 250
+},
+"lib/atlas_pca/mpc_otx.rb": {
+"b": 379,
+"n": 716,
+"p": 1.0,
+"t": 189
+},
+"lib/atlas_pca/mpc_spdz.rb": {
+"b": 480,
+"n": 1161,
+"p": 1.0,
+"t": 165
+},
+"lib/atlas_pca/nl_approval.rb": {
+"b": 575,
+"n": 926,
+"p": 0.154,
+"u": 18.2
+},
+"lib/atlas_pca/notary.rb": {
+"b": 554,
+"n": 1390,
+"p": 0.978
+},
+"lib/atlas_pca/oauth.rb": {
+"b": 440,
+"n": 1296,
+"p": 0.985
+},
+"lib/atlas_pca/objective_binding.rb": {
+"b": 563,
+"n": 439,
+"p": 0.064,
+"u": 9.6
+},
+"lib/atlas_pca/objective_risk.rb": {
+"b": 467,
+"n": 2517,
+"p": 0.221,
+"u": 20.7
+},
+"lib/atlas_pca/obligations.rb": {
+"b": 482,
+"n": 742,
+"p": 0.036,
+"u": 5.3
+},
+"lib/atlas_pca/oidc.rb": {
+"b": 506,
+"n": 2607,
+"p": 0.969
+},
+"lib/atlas_pca/openai.rb": {
+"b": 569,
+"n": 130,
+"p": 0.992
+},
+"lib/atlas_pca/openai_agents.rb": {
+"b": 493,
+"n": 1450,
+"p": 0.99
+},
+"lib/atlas_pca/operations.rb": {
+"b": 535,
+"n": 1270,
+"p": 0.023,
+"u": 12.9
+},
+"lib/atlas_pca/oprf.rb": {
+"b": 577,
+"n": 941,
+"p": 0.93
+},
+"lib/atlas_pca/optimistic.rb": {
+"b": 602,
+"n": 771,
+"p": 0.022,
+"u": 8.2
+},
+"lib/atlas_pca/optimistic_adjudication.rb": {
+"b": 600,
+"n": 770,
+"p": 0.13,
+"u": 17.9
+},
+"lib/atlas_pca/optimistic_open.rb": {
+"b": 474,
+"n": 222,
+"p": 0.23,
+"u": 21.3
+},
+"lib/atlas_pca/otel.rb": {
+"b": 571,
+"n": 443,
+"p": 0.92
+},
+"lib/atlas_pca/passport.rb": {
+"b": 572,
+"n": 622,
+"p": 0.024,
+"u": 8.3
+},
+"lib/atlas_pca/passport_api.rb": {
+"b": 429,
+"n": 1357,
+"p": 0.133,
+"u": 11.2
+},
+"lib/atlas_pca/payments.rb": {
+"b": 484,
+"n": 2005,
+"p": 0.98
+},
+"lib/atlas_pca/payments_rails.rb": {
+"b": 478,
+"n": 1071,
+"p": 0.993
+},
+"lib/atlas_pca/payments_token.rb": {
+"b": 593,
+"n": 687,
+"p": 0.99
+},
+"lib/atlas_pca/pca_grant.rb": {
+"b": 565,
+"n": 394,
+"p": 0.01,
+"u": 3.3
+},
+"lib/atlas_pca/plan_lifecycle.rb": {
+"b": 565,
+"n": 856,
+"p": 0.011,
+"u": 8.2
+},
+"lib/atlas_pca/policy_bridge.rb": {
+"b": 509,
+"n": 4047,
+"p": 0.963
+},
+"lib/atlas_pca/policy_bridge_cel.rb": {
+"b": 538,
+"n": 2535,
+"p": 0.962
+},
+"lib/atlas_pca/policy_ci.rb": {
+"b": 509,
+"n": 3423,
+"p": 0.938
+},
+"lib/atlas_pca/policy_classes.rb": {
+"b": 605,
+"n": 576,
+"p": 0.01,
+"u": 8.8
+},
+"lib/atlas_pca/policy_debug.rb": {
+"b": 482,
+"n": 987,
+"p": 0.207,
+"u": 20.0
+},
+"lib/atlas_pca/policy_link.rb": {
+"b": 442,
+"n": 1587,
+"p": 0.008,
+"u": 3
+},
+"lib/atlas_pca/policy_sim.rb": {
+"b": 474,
+"n": 566,
+"p": 0.14,
+"u": 13.7
+},
+"lib/atlas_pca/policy_templates.rb": {
+"b": 403,
+"n": 217,
+"p": 0.138,
+"u": 10.2
+},
+"lib/atlas_pca/policy_vm.rb": {
+"b": 455,
+"n": 979,
+"p": 0.382,
+"u": 30.3
+},
+"lib/atlas_pca/pq.rb": {
+"b": 567,
+"n": 517,
+"p": 0.433,
+"u": 49.0
+},
+"lib/atlas_pca/pq_quorum.rb": {
+"b": 534,
+"n": 1310,
+"p": 0.165,
+"u": 17.9
+},
+"lib/atlas_pca/pq_threshold.rb": {
+"b": 457,
+"n": 1479,
+"p": 0.782
+},
+"lib/atlas_pca/pq_threshold_experimental.rb": {
+"b": 485,
+"n": 258,
+"p": 0.298,
+"u": 27.1
+},
+"lib/atlas_pca/predicates.rb": {
+"b": 601,
+"n": 3424,
+"p": 0.058,
+"u": 10.0
+},
+"lib/atlas_pca/private_file.rb": {
+"b": 546,
+"n": 890,
+"p": 0.772
+},
+"lib/atlas_pca/progress.rb": {
+"b": 523,
+"n": 2357,
+"p": 0.205,
+"u": 22.8
+},
+"lib/atlas_pca/prohibitions.rb": {
+"b": 608,
+"n": 3442,
+"p": 0.02,
+"u": 10.1
+},
+"lib/atlas_pca/protect.rb": {
+"b": 567,
+"n": 186,
+"p": 0.008,
+"u": 5.8
+},
+"lib/atlas_pca/provenance_gate.rb": {
+"b": 413,
+"n": 1257,
+"p": 0.014,
+"u": 3
+},
+"lib/atlas_pca/rack_middleware.rb": {
+"b": 529,
+"n": 1298,
+"p": 0.028,
+"u": 13.1
+},
+"lib/atlas_pca/rag.rb": {
+"b": 412,
+"n": 786,
+"p": 0.995
+},
+"lib/atlas_pca/rails.rb": {
+"b": 402,
+"n": 81,
+"p": 0.988
+},
+"lib/atlas_pca/ratchet.rb": {
+"b": 577,
+"n": 1141,
+"p": 0.98
+},
+"lib/atlas_pca/ratchet_accumulator.rb": {
+"b": 574,
+"n": 715,
+"p": 0.96
+},
+"lib/atlas_pca/ratchet_group.rb": {
+"b": 571,
+"n": 499,
+"p": 0.913
+},
+"lib/atlas_pca/read_vault.rb": {
+"b": 575,
+"n": 1113,
+"p": 0.003,
+"u": 4.3
+},
+"lib/atlas_pca/readside.rb": {
+"b": 603,
+"n": 1308,
+"p": 0.004,
+"u": 4.4
+},
+"lib/atlas_pca/reference_helpers.rb": {
+"b": 570,
+"n": 891,
+"p": 0.217,
+"u": 26.2
+},
+"lib/atlas_pca/reference_names.rb": {
+"b": 476,
+"n": 63,
+"p": 0.27,
+"u": 23.2
+},
+"lib/atlas_pca/refusal_help.rb": {
+"b": 567,
+"n": 186,
+"p": 0.008,
+"u": 5.8
+},
+"lib/atlas_pca/reputation.rb": {
+"b": 390,
+"n": 799,
+"p": 0.103,
+"u": 8.1
+},
+"lib/atlas_pca/revocation_staleness.rb": {
+"b": 1180,
+"n": 514,
+"p": 0.012,
+"u": 25.2
+},
+"lib/atlas_pca/revoke.rb": {
+"b": 586,
+"n": 1529,
+"p": 0.96
+},
+"lib/atlas_pca/risk.rb": {
+"b": 507,
+"n": 1000,
+"p": 0.06,
+"u": 13.7
+},
+"lib/atlas_pca/rotate.rb": {
+"b": 575,
+"n": 645,
+"p": 1.0
+},
+"lib/atlas_pca/ruby_llm.rb": {
+"b": 599,
+"n": 51,
+"p": 1.0
+},
+"lib/atlas_pca/safe_regex.rb": {
+"b": 518,
+"n": 2036,
+"p": 0.028,
+"u": 3.6
+},
+"lib/atlas_pca/safety_certificate.rb": {
+"b": 476,
+"n": 1019,
+"p": 0.143,
+"u": 13.7
+},
+"lib/atlas_pca/sandbox.rb": {
+"b": 538,
+"n": 3478,
+"p": 0.94
+},
+"lib/atlas_pca/sandbox_egress.rb": {
+"b": 570,
+"n": 844,
+"p": 0.94
+},
+"lib/atlas_pca/sandbox_wasm.rb": {
+"b": 407,
+"n": 1271,
+"p": 0.2,
+"u": 25.0
+},
+"lib/atlas_pca/schema.rb": {
+"b": 577,
+"n": 816,
+"p": 0.807
+},
+"lib/atlas_pca/scim.rb": {
+"b": 570,
+"n": 1539,
+"p": 0.96
+},
+"lib/atlas_pca/scitt.rb": {
+"b": 468,
+"n": 2243,
+"p": 0.989
+},
+"lib/atlas_pca/scitt_log.rb": {
+"b": 493,
+"n": 1447,
+"p": 0.997
+},
+"lib/atlas_pca/sdjwt.rb": {
+"b": 586,
+"n": 2011,
+"p": 0.92,
+"c": 4.21,
+"f": 1200
+},
+"lib/atlas_pca/semantic_threshold.rb": {
+"b": 389,
+"n": 1045,
+"p": 0.188,
+"u": 13.8
+},
+"lib/atlas_pca/server_guard.rb": {
+"b": 554,
+"n": 788,
+"p": 0.306,
+"u": 33.8
+},
+"lib/atlas_pca/session.rb": {
+"b": 485,
+"n": 112,
+"p": 0.214,
+"u": 18.9
+},
+"lib/atlas_pca/siem.rb": {
+"b": 512,
+"n": 2520,
+"p": 0.911,
+"c": 2.4,
+"f": 100
+},
+"lib/atlas_pca/signals.rb": {
+"b": 509,
+"n": 4355,
+"p": 0.965
+},
+"lib/atlas_pca/signers_more.rb": {
+"b": 521,
+"n": 1330,
+"p": 0.027,
+"u": 9.9
+},
+"lib/atlas_pca/signers_siblings.rb": {
+"b": 567,
+"n": 312,
+"p": 0.131,
+"u": 17.8
+},
+"lib/atlas_pca/sigstore_bundle.rb": {
+"b": 524,
+"n": 3646,
+"p": 0.025,
+"u": 11.9,
+"c": 14.15,
+"f": 318
+},
+"lib/atlas_pca/spiffe.rb": {
+"b": 516,
+"n": 3426,
+"p": 0.972
+},
+"lib/atlas_pca/stepup.rb": {
+"b": 481,
+"n": 541,
+"p": 0.048,
+"u": 12.2
+},
+"lib/atlas_pca/store_conformance.rb": {
+"b": 544,
+"n": 2334,
+"p": 0.036,
+"u": 15.4
+},
+"lib/atlas_pca/store_conformance_cli.rb": {
+"b": 568,
+"n": 568,
+"p": 0.93
+},
+"lib/atlas_pca/store_conformance_crash.rb": {
+"b": 565,
+"n": 326,
+"p": 1.0
+},
+"lib/atlas_pca/store_conformance_load.rb": {
+"b": 412,
+"n": 171,
+"p": 1.0
+},
+"lib/atlas_pca/store_conformance_model.rb": {
+"b": 527,
+"n": 1339,
+"p": 0.983
+},
+"lib/atlas_pca/store_conformance_pca_state.rb": {
+"b": 573,
+"n": 1314,
+"p": 0.9
+},
+"lib/atlas_pca/store_conformance_profiles.rb": {
+"b": 557,
+"n": 5627,
+"p": 0.979
+},
+"lib/atlas_pca/store_conformance_runner.rb": {
+"b": 472,
+"n": 1192,
+"p": 0.933
+},
+"lib/atlas_pca/store_conformance_worker.rb": {
+"b": 486,
+"n": 88,
+"p": 1.0
+},
+"lib/atlas_pca/taint.rb": {
+"b": 367,
+"n": 544,
+"p": 0.129,
+"u": 10.2
+},
+"lib/atlas_pca/testing.rb": {
+"b": 577,
+"n": 1149,
+"p": 0.94
+},
+"lib/atlas_pca/txn_tokens.rb": {
+"b": 473,
+"n": 808,
+"p": 0.973
+},
+"lib/atlas_pca/undo.rb": {
+"b": 543,
+"n": 1306,
+"p": 0.031,
+"u": 12.0
+},
+"lib/atlas_pca/undo_coordinator.rb": {
+"b": 539,
+"n": 2114,
+"p": 0.461,
+"u": 50.4
+},
+"lib/atlas_pca/undo_stores.rb": {
+"b": 457,
+"n": 1017,
+"p": 0.239,
+"u": 20.5
+},
+"lib/atlas_pca/vc.rb": {
+"b": 462,
+"n": 1433,
+"p": 0.921
+},
+"lib/atlas_pca/vdf.rb": {
+"b": 444,
+"n": 1720,
+"p": 0.983
+},
+"lib/atlas_pca/verify_verdict.rb": {
+"b": 489,
+"n": 3058,
+"p": 0.967
+},
+"lib/atlas_pca/wallet.rb": {
+"b": 516,
+"n": 2998,
+"p": 0.929,
+"t": 462
+},
+"lib/atlas_pca/wallet_card.rb": {
+"b": 537,
+"n": 2221,
+"p": 0.95,
+"t": 289
+},
+"lib/atlas_pca/wallet_channel.rb": {
+"b": 521,
+"n": 2247,
+"p": 0.94,
+"t": 111
+},
+"lib/atlas_pca/wallet_delivery.rb": {
+"b": 493,
+"n": 304,
+"p": 1.0,
+"t": 43
+},
+"lib/atlas_pca/wallet_handlers.rb": {
+"b": 556,
+"n": 318,
+"p": 0.967,
+"t": 72
+},
+"lib/atlas_pca/wallet_population.rb": {
+"b": 499,
+"n": 735,
+"p": 0.987,
+"t": 121
+},
+"lib/atlas_pca/wallet_pricing.rb": {
+"b": 479,
+"n": 605,
+"p": 0.98,
+"t": 101
+},
+"lib/atlas_pca/webauthn.rb": {
+"b": 427,
+"n": 1558,
+"p": 0.985
+},
+"lib/atlas_pca/webbotauth.rb": {
+"b": 441,
+"n": 3838,
+"p": 0.984
+},
+"lib/atlas_pca/whatwg_url.rb": {
+"b": 535,
+"n": 1053,
+"p": 0.63
+},
+"lib/atlas_pca/wire_checks.rb": {
+"b": 574,
+"n": 981,
+"p": 0.314,
+"u": 38.6
+},
+"lib/atlas_pca/workflow.rb": {
+"b": 583,
+"n": 1779,
+"p": 0.012,
+"u": 7.0
+},
+"lib/atlas_pca/zk.rb": {
+"b": 515,
+"n": 2625,
+"p": 0.214,
+"u": 22.5
+},
+"lib/atlas_pca/zk_ceremony.rb": {
+"b": 392,
+"n": 682,
+"p": 0.186,
+"u": 14.5
+},
+"lib/atlas_pca/zk_native.rb": {
+"b": 486,
+"n": 421,
+"p": 0.359,
+"u": 34.1
+}
+}
